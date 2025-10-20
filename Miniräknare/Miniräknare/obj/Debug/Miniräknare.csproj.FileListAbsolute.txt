@@ -1,0 +1,11 @@
+C:\Users\max84\source\repos\Miniräknare\Miniräknare\bin\Debug\Miniräknare.exe.config
+C:\Users\max84\source\repos\Miniräknare\Miniräknare\bin\Debug\Miniräknare.exe
+C:\Users\max84\source\repos\Miniräknare\Miniräknare\bin\Debug\Miniräknare.pdb
+C:\Users\max84\source\repos\Miniräknare\Miniräknare\obj\Debug\Miniräknare.csproj.AssemblyReference.cache
+C:\Users\max84\source\repos\Miniräknare\Miniräknare\obj\Debug\Miniräknare.csproj.SuggestedBindingRedirects.cache
+C:\Users\max84\source\repos\Miniräknare\Miniräknare\obj\Debug\Miniräknare.Form1.resources
+C:\Users\max84\source\repos\Miniräknare\Miniräknare\obj\Debug\Miniräknare.Properties.Resources.resources
+C:\Users\max84\source\repos\Miniräknare\Miniräknare\obj\Debug\Miniräknare.csproj.GenerateResource.cache
+C:\Users\max84\source\repos\Miniräknare\Miniräknare\obj\Debug\Miniräknare.csproj.CoreCompileInputs.cache
+C:\Users\max84\source\repos\Miniräknare\Miniräknare\obj\Debug\Miniräknare.exe
+C:\Users\max84\source\repos\Miniräknare\Miniräknare\obj\Debug\Miniräknare.pdb
